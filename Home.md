@@ -1,2 +1,2 @@
 Welcome to the kungfu wiki!
-[](images/demo.jpg)
+[[https://github.com/lufeili/kungfu/blob/main/images/demo.jpg|alt=demo]]
